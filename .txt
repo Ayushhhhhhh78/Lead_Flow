@@ -1,0 +1,39 @@
+lead-capture-system/
+│
+├── frontend/                      # User-facing part
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── backend/                       # Main server
+│   ├── node_modules/              # auto-generated (DO NOT TOUCH)
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── server.js                 # entry point
+│   │
+│   ├── routes/
+│   │   └── leadRoutes.js
+│   │
+│   ├── controllers/
+│   │   └── leadController.js
+│   │
+│   ├── models/
+│   │   └── Lead.js
+│   │
+│   ├── services/
+│   │   ├── emailService.js
+│   │   ├── whatsappService.js
+│   │   └── followupService.js
+│   │
+│   ├── config/
+│   │   └── db.js
+│   │
+│   └── utils/
+│       └── logger.js
+│
+├── automation/                    # n8n backup / workflows
+│   └── n8n-workflow.json
+│
+├── .env                          # secrets (IMPORTANT)
+├── .gitignore
+└── README.md
